@@ -1,0 +1,430 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+/* MENU */
+nav{
+  display: flex; /* Alinha logo e links lado a lado */
+  justify-content: space-between; /* Espaço entre logo e links */
+  align-items: center; /* Centraliza verticalmente */
+  padding: 1rem;
+  color: white;
+  background-color: #F8ECE4;
+  margin: 0vh;
+  height: 5vh;
+  font-family: "league spartan";
+}
+#nav_mobile{
+    display: none;
+}
+ul{
+    display: flex;
+    gap: 50px;
+    margin-right: 60px;
+}
+li{
+    list-style: none;
+    font-size: 20px;
+   
+}
+a {
+  text-decoration: none;
+}
+ul a:visited{
+    color: black;
+}
+ul a{
+    color: black;
+}
+#logo{
+    transform: scale(0.3,0.3);
+    margin-left: -50px;
+}
+
+/* INICIO */
+#home{
+    background-color: #f1e3da;
+    height: 85vh;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    font-size: 40px;
+    font-weight: normal;
+    font-family: "bbh bartle";
+}
+#academia{
+    color: #ffffff;
+    text-shadow: 0px 5px 10px rgb(136, 125, 125);
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    padding-right: 14px;
+    width: 10px;
+}
+#resto{
+    font-family: "bbh bartle";
+    letter-spacing: 3px;
+}
+/* QUEM SOMOS */
+#explain{
+    height: 75vh;
+    background-color: #a39a94;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-family: "montserrat";
+    text-align: justify;
+    font-size: 20px;
+    
+}
+#title_2{
+    font-family: "lexend";
+    font-size: 30px;
+}
+#p_1{
+    margin-top: 40px;
+    width: 900px;
+    
+}
+/* SERVIÇOS */
+#services{
+    height: 75vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 150px;
+    font-family: "montserrat";
+    color: #222120;
+}
+.treinamento{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.treinamento .fa-rocket{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(7,7);
+}
+#foguete{
+    border: 1px solid #352517;
+    padding: 100px;
+    border-radius: 1000px;
+    color: #ffffff;
+    background-color: #352517;
+}
+.treinamento #rocket{
+    margin-top: 10px;
+    color: #000000;
+}
+
+.alvo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.alvo .fa-bullseye{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(7,7);
+}
+#target{
+    border: 1px solid #ff7700;
+    background-color: #ff7700;
+    padding: 100px;
+    border-radius: 100%;
+    color: #ffffff;
+}
+#target:hover{
+    animation-name: alvo; /* Nome da animação */
+    animation-duration: 10s; /* Duração de 2 segundos */
+    animation-iteration-count: infinite; /* Repete infinitamente */
+    animation-direction: alternate;
+}
+#bolt:hover{
+    animation-name: raio; /* Nome da animação */
+    animation-duration: 10s; /* Duração de 2 segundos */
+    animation-iteration-count: infinite; /* Repete infinitamente */
+    animation-direction: alternate;
+}
+#foguete:hover{
+    animation-name: foguete; /* Nome da animação */
+    animation-duration: 10s; /* Duração de 2 segundos */
+    animation-iteration-count: infinite; /* Repete infinitamente */
+    animation-direction: alternate;
+}
+.alvo #alvo{
+    margin-top: 10px;
+    color: #000000;
+}
+
+.raio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.raio .fa-bolt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(7,7);
+}
+#bolt{
+    border: 1px solid #e9e509;
+    background-color: #e9e509;
+    padding: 100px;
+    border-radius: 100%;
+    color: #ffffff;
+}
+.raio #raio{
+    margin-top: 10px;
+    color: #000000;
+}
+.treinamento ins{
+    text-decoration-color: #352517;
+    text-shadow: 1px 1px 20px #352517;
+}
+.raio ins{
+    text-decoration-color: #e9e509;
+    text-shadow: 1px 1px 20px #e9e509;
+}
+.alvo ins{
+    text-decoration-color: #ff7700;
+    text-shadow: 1px 1px 20px #ff7700;
+}
+/* FORMULÁRIO */
+#form{
+    background-color: #e6cdb7;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 62.5vh;
+}
+#form_form{
+    margin-left: 130px;
+    font-family: "montserrat";
+    color: #1f150d;
+}
+#form_img{
+   margin-top:5px ;
+   margin-left: -1px;
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    margin-right: 10px;
+    margin-top: 15px;
+}
+#email{
+    width: 460px;
+    height: 30px;
+    font-family: "lexend";
+    outline-style: none;
+    background-color: #e6cdb7;
+    border: none;
+    color: #352517;
+    border-bottom: 1px solid #352517;
+}
+#name{
+    width: 460px;
+    height: 30px;
+    font-family: "lexend";
+    outline-style: none;
+    background-color: #e6cdb7;
+    border: none;
+    color: #352517;
+    border-bottom: 1px solid #352517;
+}
+#tel{
+    width: 460px;
+    height: 30px;
+    font-family: "lexend";
+    outline-style: none;
+    background-color: #e6cdb7;
+    border: none;
+    color: #352517;
+    border-bottom: 1px solid #352517;
+}
+input::placeholder{
+    color: #352517;
+}
+#submit{
+    margin-top: 13px;
+    background-color: #e6cdb7;
+    border: 1px solid #352517;
+    font-family: "lexend";
+    padding: 10px;
+    width: 360px;
+    border-radius: 20px;
+}
+footer{
+    background-color: #000000;
+    color: #fff;
+    font-family: "montserrat";
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+#footer_img{
+    display: flex;
+    align-items: start;
+}
+#footer_txt{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 25px;
+    margin-top: 50px;
+}
+#copyright{
+    font-weight: 300;
+}
+a{
+    color: white;
+}
+a:visited{
+    color: rgb(255, 255, 255);
+}
+
+@keyframes alvo{
+    100%{transform: rotateX(360deg);}
+}
+@keyframes raio{
+    100%{transform: rotateY(360deg);}
+}
+@keyframes foguete{
+    100%{transform: rotateZ(360deg);}
+    
+}
+#footer_img2{
+    display: none;
+}
+@media screen and (max-width:425px){
+    body{
+        width: 425px;
+    }
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    ul{
+        display: none;
+    }
+    #logo{
+        margin-left: -105px;
+    }
+    #home{
+        font-size: 9px;
+    }
+    #title{
+        width: 425px;
+        font-size: 25.7px;
+        text-align: center;
+        line-height: 50px;
+        transform: scale(0.7,0.7);
+    }
+    #p_1{
+        width: 40vh;
+        font-size: 15px;
+    }
+    #title_2{
+        width: 30vh;
+        font-size: 20px;
+        text-align: center;
+    }
+    #services{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        height: 100vh;
+        transform: scale(0.6,0.6);
+        gap: 100px;
+    }
+
+    #form_txt{
+        font-size: 15px;
+        width: 320px;
+        margin-left: -150px;
+        margin-right: 5px;
+    }
+    #form_img{
+        display: none;
+    }
+    #form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    form{
+        width: 70px;
+        transform: scale(0.8,0.8);
+        margin: 0;
+    }
+    #name{
+        width: 300px;
+        margin-right: 5px;
+    }
+    #email{
+        width: 300px;
+        margin-right: 5px;
+    }
+    #tel{
+        width: 300px;
+        margin-right: 5px;
+    }
+    #submit{
+        width: 300px;
+        margin-right: 5px;
+    }
+
+
+    footer{
+        display: flex;
+        align-items: center;
+        flex-direction: column-reverse;
+        justify-content: center;
+        background-color: #000000;
+        
+    }
+    #footer_img2{
+        transform: scale(0.7,0.7);
+        object-position: center;
+        margin-bottom: 150px;
+        position: relative;
+        top: 100px;
+        display: inline;
+    }
+    #footer_img{
+        display: none;
+    }
+    #footer_txt{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 50px;
+        margin-bottom: -70px;
+        font-size: 20px;
+    }
+}
